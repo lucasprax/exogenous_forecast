@@ -1,0 +1,5 @@
+model,fields,validation_mae,supplied_mae,replay_mae
+History,11,10.259,8.494,8.494
+History with archived local procedure,12,10.291,8.509,8.489
+Levels,343,9.238,7.347,
+Census and cohorts,341,8.652,7.017,7.018

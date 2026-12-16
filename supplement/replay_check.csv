@@ -1,0 +1,11 @@
+check,n,value
+two-year mean in the 2024 row uses 2023,2420,1.0
+"two-year mean in the preceding row, copied by the replay, uses 2023",2420,0.0628099173553719
+MAE target_in_input,1463,7.4121667805878335
+MAE current_lags,1463,10.898838004101162
+MAE replay,1463,12.488721804511279
+Spearman of current_lags minus replay with the latest annual change,1463,0.08712570468951186
+"MAE current_lags, largest quarter of latest changes",376,19.210106382978722
+"MAE current_lags, other series",1087,8.023919043238271
+"MAE replay, largest quarter of latest changes",376,22.819148936170212
+"MAE replay, other series",1087,8.915363385464582

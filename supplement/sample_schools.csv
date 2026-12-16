@@ -1,0 +1,15 @@
+field,value,schools
+region,Northeast,153
+region,Southeast,127
+region,North,66
+region,South,63
+region,Central-West,28
+TP_DEPENDENCIA,municipal,337
+TP_DEPENDENCIA,state,97
+TP_DEPENDENCIA,federal,2
+TP_DEPENDENCIA,private,1
+TP_LOCALIZACAO,urban,261
+TP_LOCALIZACAO,rural,176
+municipalities,n,403
+missing municipality,n,0
+states,n,27
