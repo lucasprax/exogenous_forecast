@@ -18,6 +18,8 @@ python -u describe_sample.py "$scratch/panel.csv" "$scratch/full.csv"
 python -u overlap_checks.py "$scratch/panel.csv" "$scratch/full.csv" "$scratch/checks.pkl"
 python -u evaluate_checks.py "$scratch/main.pkl" "$scratch/checks.pkl" "$scratch/full.csv"
 python -u sensitivity.py "$scratch/panel.csv" "$scratch/full.csv" "$scratch"
+python -u review_checks.py "$scratch/main.pkl" "$scratch/full.csv"
+python -u tree_limit.py "$scratch/panel.csv" "$scratch/full.csv"
 python -u local_benchmark.py "$scratch/panel.csv" "$scratch/full.csv" "$scratch/local.pkl" "$scratch/histories.csv"
 python -u evaluate_local.py "$scratch/local.pkl" "$scratch/main.pkl"
 python -u replay_check.py

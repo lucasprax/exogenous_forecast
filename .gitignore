@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# Study data and row-level outputs stay out of the repository
+*.pkl
+*.zip
+05_amostras_e_dados/
+03_resultados_completos/
+panel.csv
+full.csv
+reconciled.csv
+histories.csv
+forecasts.csv
+gap.csv
+stage_totals_2017_2022.csv

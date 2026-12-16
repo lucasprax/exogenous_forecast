@@ -16,6 +16,10 @@ This supplement separates independent review of the reported aggregates from ref
 | Section V-F, inherited constants | sensitivity.csv | sensitivity.py |
 | Table 11 and Section V-G | local_metrics.csv, local_pairs.csv | local_benchmark.py, evaluate_local.py |
 | Section IV-E, archived local procedure | replay_check.csv | replay_check.py |
+| Table 5 and Section V-B, RMSE by layer and municipalities with disasters | layer_rmse.csv, s2id_exposure.csv | review_checks.py |
+| Section V-F, ridge with a selected penalty | ridge_tuned.csv, ridge_choices.csv | review_checks.py |
+| Section V-F, up to 3,000 trees | tree_limit.csv, tree_limit_choices.csv | tree_limit.py |
+| Section III-A, comparison with the 2022 Census, and Section IV, clipping ranges | national_profile.csv, clipping.csv | review_checks.py |
 | Section V-E, earlier high school estimates | stage.csv, external_db_ablation_by_stage.csv | summarize.py, archived |
 
 sample_keys.csv lists the INEP school codes and the stage codes of the 3,636 sampled series.
@@ -28,7 +32,7 @@ The public files of 2017-2022 have enrollment by school and stage, without grade
 
 ### History of the analysis
 
-An earlier version used the supplied histories and fixed settings. A first check with selected settings on those histories, with 24 settings, six tree counts up to 1,000 and a learning rate of 0.025, gave a gain of 0.049 for external indicators (95% interval 0.017 to 0.082), concentrated in 2025. The present design was then fixed, with reconciled histories and a wider range of trees, before any of its scores were computed. All versions are reported in Table 9 or here.
+An earlier version used the supplied histories and fixed settings. A first check with selected settings on those histories, with 24 settings, six tree counts up to 1,000 and a learning rate of 0.025, gave a gain of 0.049 for external indicators (95% interval 0.017 to 0.082), concentrated in 2025. The present design was then fixed, with reconciled histories and a wider range of trees, before any of its scores were computed. All versions are reported in Table 9 or here. The checks in review_checks.py and tree_limit.py were added after the main results were known.
 
 ### Why the archived local forecasts are not evidence
 
